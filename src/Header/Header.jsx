@@ -1,0 +1,31 @@
+import icon from './Header_assets/Rectangle.png'
+import strelka from './Header_assets/strelka.png'
+import '../index.css'
+
+export default function Header(){
+    return(
+        <>
+            <header className='w-full h-[64px] flex justify-center items-center font-[Roboto] text-white '>
+                <nav className='w-[1120px] h-[64px] flex justify-between items-center'>
+                    <div className='w-[506px] h-[64px] flex justify-between items-center'>
+                        <img src={icon} alt="" />
+                        <div className='flex justify-between'>
+                            <a>Product</a>
+                            <img className='p-[5px]' src={strelka} alt="" />
+                        </div>
+                        <div className='flex justify-between'>
+                            <a>Developers</a>
+                            <img className='p-[5px]' src={strelka} alt="" />
+                        </div>
+                        <a>Beta</a>
+                        <a>Pricing</a>
+                    </div>
+                    <div className='w-[197px] flex justify-between items-center'>
+                        <button type="button" className='bg-[#24B47E] w-[128px] h-[30px] font-semibold'>Start your project</button>
+                        <button type="button">Sign in</button>
+                    </div>
+                </nav>
+            </header>
+        </>
+    )
+}
