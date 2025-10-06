@@ -1,5 +1,7 @@
 import img from './Main-assets/Frame.png'
 import img2 from './Main-assets/Frame2.png'
+import img3 from './Main-assets/Frame3.png'
+import img4 from './Main-assets/Frame4.png'
 import icon from './Main-assets/icon.png'
 import icon1 from './Main-assets/icon1.png'
 import icon2 from './Main-assets/icon2.png'
@@ -7,8 +9,12 @@ import icon3 from './Main-assets/icon3.png'
 import icon4 from './Main-assets/icon4.png'
 import icon5 from './Main-assets/icon5.png'
 import icon6 from './Main-assets/icon6.png'
+import icon7 from './Main-assets/icon7.png'
+import icon8 from './Main-assets/icon8.png'
 import krest from './Main-assets/krest.png'
 import Group from './Main-assets/Group.png'
+import strelka from './Main-assets/strelka.png'
+
 
 export default function Main(){
     return(
@@ -109,6 +115,86 @@ export default function Main(){
                                     <hr className='border-[#2A2A2A]'/>
                                 </div>
                             </div>
+                        </div>
+                    </div>
+                </section>
+                <section className='w-[100%] h-[655px] flex justify-center items-center text-white'>
+                    <div className='w-[1120px] h-[511px] flex justify-between '>
+                        <div className='w-[429px] h-[446px] flex justify-between flex-col'>
+                            <div className='h-[188px] flex justify-between flex-col'>
+                                <h1 className='text-[36px]'>Simple and convenient APIs</h1>
+                                <p className='text-[14px]'>Built from the ground-up for interoperable authentication.</p>
+                                <p className='text-[14px] w-[388px]'>Fast and easy to implement using our powerful library clients. Asset optimization and image transformation coming soon!</p>
+                            </div>
+                            <div className='flex justify-between w-[429px] h-[189px]'>
+                                <div className='w-[192px] h-[143px] flex flex-col justify-between items-start'>
+                                    <img src={icon7} alt="" />
+                                    <p className='text-[18px]'>CDN integration</p>
+                                    <p className='text-[14px] h-[40px]'>Serve from the edge to reduce latency.</p>
+                                    <div className='bg-[#3182CE10] text-[#4299E1] rounded-[100px] w-[97px] h-[20px] text-[12px] text-center'>
+                                        <p>Coming soon</p>
+                                    </div>
+                                </div>
+                                <div className='w-[192px] h-[189px] flex flex-col justify-between items-start'>
+                                    <img src={icon8} alt="" />
+                                    <p className='text-[12px] leading-[28px] w-[123px]'>Auto transformation & optimisation</p>
+                                    <p className='text-[14px] h-[40px]'>Resize and compress your media before you serve it.</p>
+                                    <div className='bg-[#3182CE10] text-[#4299E1] rounded-[100px] w-[97px] h-[20px] text-[12px] text-center'>
+                                        <p>Coming soon</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div className='w-[528px] h-[310px] flex justify-between items-center flex-col'>
+                            <div className='w-[100%] h-[30px] flex justify-between items-center text-[11px]'>
+                                <div className='w-[90px] h-[30px] flex justify-center items-center bg-[#2A2A2A] rounded-[4px]'>
+                                    <p>Upload a file</p>
+                                </div>
+                                <div className='w-[106px] h-[30px] flex justify-center items-center text-[#666666]'>
+                                    <p>Download a file</p>
+                                </div>
+                                <div className='w-[65px] h-[30px] flex justify-center items-center text-[#666666]'>
+                                    <p>List files</p>
+                                </div>
+                                <div className='w-[143px] h-[30px] flex justify-center items-center text-[#666666]'>
+                                    <p>Move and rename files</p>
+                                </div>
+                                <div className='w-[80px] h-[30px] flex justify-center items-center text-[#666666]'>
+                                    <p>Delete files</p>
+                                </div>
+                            </div>
+                            <img src={img3} alt="" />
+                        </div>
+                    </div>
+                </section>
+                <section className='w-[100%] h-[555px] flex justify-center items-center text-white'>
+                    <div className='w-[1120px] h-[357px] flex justify-between '>
+                        <div className='w-[429px] h-[302px] flex justify-between flex-col'>
+                            <div className='h-[302px] flex justify-between flex-col'>
+                                <h1 className='text-[36px]'>Integrates natively with Supabase Auth</h1>
+                                <p className='text-[14px]'>Using Postgres Row Level Security to create Object access rules..</p>
+                                <p className='text-[14px] w-[424px]'>Storage Authorization is built around Postgres so that you can use any combination of SQL, Postgres functions, and even your own metadata to write policies.</p>
+                                <div className='w-[205px] h-[36px] bg-[#2A2A2A] flex justify-center items-center rounded-[4px]'>
+                                    <div className='w-[179px] h-[18px] flex justify-between items-center'>
+                                        <img src={strelka} alt="" />
+                                        <p className='text-[14px]'>Expore documentation</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div className='w-[528px] h-[357px] flex justify-between items-center flex-col'>
+                            <div className='w-[100%] h-[30px] flex justify-between items-center text-[11px]'>
+                                <div className='w-[164px] h-[30px] flex justify-center items-center bg-[#2A2A2A] rounded-[4px]'>
+                                    <p>Public access to a bucket</p>
+                                </div>
+                                <div className='w-[157px] h-[30px] flex justify-center items-center text-[#666666]'>
+                                    <p>Public access to a folder</p>
+                                </div>
+                                <div className='w-[208px] h-[30px] flex justify-center items-center text-[#666666]'>
+                                    <p>Authenticated access to a bucket</p>
+                                </div>
+                            </div>
+                            <img src={img4} alt="" />
                         </div>
                     </div>
                 </section>
