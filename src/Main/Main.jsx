@@ -198,6 +198,12 @@ export default function Main(){
                         </div>
                     </div>
                 </section>
+                <section className='w-[100%] h-[386px] flex justify-center items-center text-white'>
+                    <div className='w-[595px] h-[129px] flex flex-col justify-between items-center'>
+                        <h1 className='text-[36px]'>Build in a weekend, scale to millions</h1>
+                        <button className='w-[153px] h-[38px] text-center bg-[#24B47E] rounded-[4px]'>Start your project</button>
+                    </div>
+                </section>
             </main>
         </>
     )
