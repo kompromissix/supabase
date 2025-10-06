@@ -21,8 +21,8 @@ export default function Header(){
                         <a>Pricing</a>
                     </div>
                     <div className='w-[197px] flex justify-between items-center'>
-                        <button type="button" className='bg-[#24B47E] w-[128px] h-[30px] font-semibold'>Start your project</button>
-                        <button type="button">Sign in</button>
+                        <button type="button" className='bg-[#24B47E] w-[128px] h-[30px] font-semibold text-[12px] text-center rounded-[4px]'>Start your project</button>
+                        <button type="button" className='text-[14px]'>Sign in</button>
                     </div>
                 </nav>
             </header>
