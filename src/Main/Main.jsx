@@ -21,8 +21,8 @@ export default function Main(){
         <>
             <main>
                 <section className="w-[100%] h-[556px] flex justify-center items-center font-[Roboto]">
-                    <div className='w-[1300px] h-[461px] flex justify-between items-center text-white'>
-                        <div className='w-[600px] h-[461px] flex flex-col justify-between items-start'>
+                    <div className='w-[1300px] h-[461px] flex justify-between items-center text-white max-[769px]:justify-center max-[769px]:w-[500px]'>
+                        <div className='w-[600px] h-[461px] flex flex-col justify-between items-start  max-[769px]-max:w-[500px]'>
                             <div className='flex justify-between w-[108px]'>
                                 <img src={icon} alt="" />
                                 <p className='text-[18px]'>Storage</p>
@@ -34,11 +34,11 @@ export default function Main(){
                             </div>
                             <button type="button" className='w-[133px] h-[38px] text-center bg-[#24B47E] text-[14px] rounded-[4px] ml-[45px]'>Start a project</button>
                         </div>
-                        <img src={img} alt="" />
+                        <img className='max-[769px]:hidden' src={img} alt="" />
                     </div>
                 </section>
-                <section className='w-[100%] h-[384px] flex justify-center items-center font-[Roboto] text-white'>
-                    <div className='w-[1120px] h-[192px] flex justify-between items-center'>
+                <section className='w-[100%] h-[384px] flex justify-center items-center font-[Roboto] text-white max-[769px]:h-[700px]'>
+                    <div className='w-[1120px] h-[192px] flex justify-between items-center max-[769px]:flex-col max-[769px]:w-[100%] max-[769px]:h-[700px]'>
                         <div className='w-[280px] h-[192px] flex flex-col justify-between items-start text-[18px]'>
                             <div className='w-[170px] flex justify-between items-center'>
                                 <img src={icon1} alt="" />
@@ -62,14 +62,14 @@ export default function Main(){
                         </div>
                     </div>
                 </section>
-                <section className='w-[100%] h-[875px] flex justify-center items-center text-white font-[Roboto]'>
-                    <div className='w-[1120px] h-[683px] flex justify-between items-center flex-col'>
-                        <div className='w-[100%] h-[137px] flex justify-between items-start flex-col'>
-                            <h1 className='font-bold text-[48px]'>Sleek dashboard for managing your media</h1>
+                <section className='w-[100%] h-[875px] flex justify-center items-center text-white font-[Roboto] max-[769px]:h-[1300px]'>
+                    <div className='w-[1120px] h-[683px] flex justify-between items-center flex-col max-[769px]:h-[1200px]'>
+                        <div className='w-[100%] h-[137px] flex justify-between items-start flex-col max-[769px]:w-[500px]'>
+                            <h1 className='font-bold text-[48px] max-[769px]:text-[30px]'>Sleek dashboard for managing your media</h1>
                             <h3 className='text-[18px]'>A complete Object Explorer so that any of your team can use.</h3>
                             <p className='text-[14px]'>Drag and drop uploading, moving objects, and multiple object selection. As easy as working on your desktop.</p>
                         </div>
-                        <div className='w-[100%] h-[482px] flex justify-between'>
+                        <div className='w-[100%] h-[482px] flex justify-between max-[769px]:flex-col max-[769px]:items-center max-[769px]:h-[950px]'>
                             <div className='w-[560px] h-[415px] flex justify-between items-center flex-col'>
                                 <div className='w-[100%] h-[30px] flex justify-between items-center text-[11px]'>
                                     <div className='w-[90px] h-[30px] flex justify-center items-center bg-[#2A2A2A] rounded-[4px]'>
@@ -90,12 +90,12 @@ export default function Main(){
                                 </div>
                                 <img src={img2} alt="" />
                             </div>
-                            <div className='w-[375px] h-[450px] flex flex-col justify-between'>
-                                <div className='w-[310px] h-[92px] flex flex-col justify-between'>
+                            <div className='w-[375px] h-[450px] flex flex-col justify-between max-[769px]:w-[100%] max-[769px]:items-center'>
+                                <div className='w-[310px] h-[92px] flex flex-col justify-between max-[769px]:w-[500px]'>
                                     <h2 className='text-[18px] font-medium'>File previews</h2>
                                     <p className='text-[16px]'>Preview any media type, including video and audio.</p>
                                 </div>
-                                <div className='w-[100%] h-[310px] flex justify-between flex-col'>
+                                <div className='w-[100%] h-[310px] flex justify-between flex-col max-[769px]:w-[500px]'>
                                     <h2 className='text-[18px]'>Check out our example app</h2>
                                     <div className='w-[373px] h-[160px] bg-[#1F1F1F] flex justify-center items-center'>
                                         <div className='w-[331px] h-[116px] flex flex-col justify-between'>
@@ -118,9 +118,9 @@ export default function Main(){
                         </div>
                     </div>
                 </section>
-                <section className='w-[100%] h-[655px] flex justify-center items-center text-white'>
-                    <div className='w-[1120px] h-[511px] flex justify-between '>
-                        <div className='w-[429px] h-[446px] flex justify-between flex-col'>
+                <section className='w-[100%] h-[655px] flex justify-center items-center text-white max-[769px]:h-[900px]'>
+                    <div className='w-[1120px] h-[511px] flex justify-between max-[769px]:w-[100%] max-[769px]:flex-col max-[769px]:h-[800px] max-[769px]:items-center'>
+                        <div className='w-[429px] h-[446px] flex justify-between flex-col max-[769px]:w-[500px]'>
                             <div className='h-[188px] flex justify-between flex-col'>
                                 <h1 className='text-[36px]'>Simple and convenient APIs</h1>
                                 <p className='text-[14px]'>Built from the ground-up for interoperable authentication.</p>
@@ -167,8 +167,8 @@ export default function Main(){
                         </div>
                     </div>
                 </section>
-                <section className='w-[100%] h-[555px] flex justify-center items-center text-white'>
-                    <div className='w-[1120px] h-[357px] flex justify-between '>
+                <section className='w-[100%] h-[555px] flex justify-center items-center text-white max-[769px]:h-[800px]'>
+                    <div className='w-[1120px] h-[357px] flex justify-between max-[769px]:flex-col max-[769px]:items-center max-[769px]:h-[730px]'>
                         <div className='w-[429px] h-[302px] flex justify-between flex-col'>
                             <div className='h-[302px] flex justify-between flex-col'>
                                 <h1 className='text-[36px]'>Integrates natively with Supabase Auth</h1>
